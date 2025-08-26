@@ -10,5 +10,10 @@ public class HomeController {
     public String home(@RequestParam String name) {
         return "Hello " +name+ ", welcome to home page.";
     }
+
+    @GetMapping("/home")
+    public String home() {
+        return "Hello, welcome to sub home page.";
+    }
     
 }
